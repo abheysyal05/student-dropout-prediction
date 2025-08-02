@@ -19,7 +19,7 @@ st.sidebar.write('Abhey Syal')
 
 
 # Upload CSV
-uploaded_file = st.file_uploader("Upload your CSV", type=["csv"])
+uploaded_file = st.file_uploader("Upload your Csv", type=["csv"])
 
 if uploaded_file:
     df = pd.read_csv(uploaded_file)
