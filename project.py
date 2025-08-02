@@ -15,7 +15,7 @@ st.set_page_config(page_title="Hello")
 st.title("📊 Student Dropout Predictor")
 #st.sidebar.image('my.jpg', width=150)
 st.sidebar.header('Project Made by:')
-st.sidebar.write('Abhey syal')
+st.sidebar.write('Abhey Syal')
 
 
 # Upload CSV
